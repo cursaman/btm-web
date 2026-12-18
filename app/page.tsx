@@ -160,7 +160,7 @@ function Directory() {
               width={640}
               height={360}
             />
-            <span className="floor-credit">{floor.credit}</span>
+            <span className="floor-caption">AI 생성 예시 이미지</span>
             <span className="floor-top">
               <span className="floor-number">
                 {floor.number}

@@ -1118,12 +1118,12 @@ button {
 .text-link span {
   color: #087fbe;
 }
-.floor-credit {
+.floor-caption {
   display: block;
   margin: 0 0 7px;
-  color: #8293a0;
-  font-size: 8px;
-  line-height: 1;
+  color: #526d81;
+  font-size: 11px;
+  line-height: 1.4;
 }
 .map-button span,
 .phone span {
@@ -1292,9 +1292,9 @@ button {
     width: 4px;
     height: 4px;
   }
-  .floor-credit {
+  .floor-caption {
     margin-bottom: 5px;
-    font-size: 7px;
+    font-size: 10px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
